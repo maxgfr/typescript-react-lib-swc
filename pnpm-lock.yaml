@@ -52,7 +52,7 @@ importers:
         version: 8.6.19(@storybook/test@8.6.15(storybook@8.6.19(prettier@3.9.10)(supports-color@5.5.0)))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(storybook@8.6.19(prettier@3.9.10)(supports-color@5.5.0))(typescript@5.9.3)
       '@storybook/react-vite':
         specifier: ^8.6.19
-        version: 8.6.19(@storybook/test@8.6.15(storybook@8.6.19(prettier@3.9.10)(supports-color@5.5.0)))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rollup@4.67.4)(storybook@8.6.19(prettier@3.9.10)(supports-color@5.5.0))(supports-color@5.5.0)(typescript@5.9.3)(vite@6.4.5(@types/node@22.20.5)(terser@5.46.0))
+        version: 8.6.19(@storybook/test@8.6.15(storybook@8.6.19(prettier@3.9.10)(supports-color@5.5.0)))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rollup@4.67.4)(storybook@8.6.19(prettier@3.9.10)(supports-color@5.5.0))(supports-color@5.5.0)(typescript@5.9.3)(vite@6.4.5(@types/node@22.20.5)(terser@5.51.4))
       '@storybook/test':
         specifier: ^8.6.15
         version: 8.6.15(storybook@8.6.19(prettier@3.9.10)(supports-color@5.5.0))
@@ -157,7 +157,7 @@ importers:
         version: 5.9.3
       vite:
         specifier: ^6.4.5
-        version: 6.4.5(@types/node@22.20.5)(terser@5.46.0)
+        version: 6.4.5(@types/node@22.20.5)(terser@5.51.4)
 
 packages:
 
@@ -2241,6 +2241,11 @@ packages:
 
   ajv-formats@3.0.1:
     resolution: {integrity: sha512-8iUql50EUR+uUcdRQ3HDqa6EVyo3docL8g5WJ3FNcWmu62IbkGUue/pEyLBW8VGKKucTPgqeks4fIU1DA4yowQ==}
+    peerDependencies:
+      ajv: ^8.0.0
+    peerDependenciesMeta:
+      ajv:
+        optional: true
 
   ajv-keywords@5.1.0:
     resolution: {integrity: sha512-YCS/JNFAUyr5vAuhk1DWm1CBxRHW9LbJ2ozWeemrIqpbsqKjHVxYPyi5GC0rjZIT5JxJ3virVTS8wk4i/Z+krw==}
@@ -5060,8 +5065,8 @@ packages:
       uglify-js:
         optional: true
 
-  terser@5.46.0:
-    resolution: {integrity: sha512-jTwoImyr/QbOWFFso3YoU3ik0jBBDJ6JTOQiy/J2YxVJdZCc+5u7skhNwiOR3FQIygFqVUPHl7qbbxtjW2K3Qg==}
+  terser@5.51.4:
+    resolution: {integrity: sha512-VPi1CkDvCWLGUVIToctNBG+NdHbSXwOPjHJnQ3pdB0XknaldnI76wSkAFOGxV2ZdkzOP5d6gpQ5c58XvDghRvw==}
     engines: {node: '>=10'}
     hasBin: true
 
@@ -6128,12 +6133,12 @@ snapshots:
       '@types/yargs': 17.0.35
       chalk: 4.1.2
 
-  '@joshwooding/vite-plugin-react-docgen-typescript@0.5.0(typescript@5.9.3)(vite@6.4.5(@types/node@22.20.5)(terser@5.46.0))':
+  '@joshwooding/vite-plugin-react-docgen-typescript@0.5.0(typescript@5.9.3)(vite@6.4.5(@types/node@22.20.5)(terser@5.51.4))':
     dependencies:
       glob: 10.5.0
       magic-string: 0.27.0
       react-docgen-typescript: 2.4.0(typescript@5.9.3)
-      vite: 6.4.5(@types/node@22.20.5)(terser@5.46.0)
+      vite: 6.4.5(@types/node@22.20.5)(terser@5.51.4)
     optionalDependencies:
       typescript: 5.9.3
 
@@ -6830,13 +6835,13 @@ snapshots:
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
 
-  '@storybook/builder-vite@8.6.19(storybook@8.6.19(prettier@3.9.10)(supports-color@5.5.0))(vite@6.4.5(@types/node@22.20.5)(terser@5.46.0))':
+  '@storybook/builder-vite@8.6.19(storybook@8.6.19(prettier@3.9.10)(supports-color@5.5.0))(vite@6.4.5(@types/node@22.20.5)(terser@5.51.4))':
     dependencies:
       '@storybook/csf-plugin': 8.6.19(storybook@8.6.19(prettier@3.9.10)(supports-color@5.5.0))
       browser-assert: 1.2.1
       storybook: 8.6.19(prettier@3.9.10)(supports-color@5.5.0)
       ts-dedent: 2.3.0
-      vite: 6.4.5(@types/node@22.20.5)(terser@5.46.0)
+      vite: 6.4.5(@types/node@22.20.5)(terser@5.51.4)
 
   '@storybook/components@8.6.19(storybook@8.6.19(prettier@3.9.10)(supports-color@5.5.0))':
     dependencies:
@@ -6916,11 +6921,11 @@ snapshots:
       react-dom: 19.3.1(react@19.3.1)
       storybook: 8.6.19(prettier@3.9.10)(supports-color@5.5.0)
 
-  '@storybook/react-vite@8.6.19(@storybook/test@8.6.15(storybook@8.6.19(prettier@3.9.10)(supports-color@5.5.0)))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rollup@4.67.4)(storybook@8.6.19(prettier@3.9.10)(supports-color@5.5.0))(supports-color@5.5.0)(typescript@5.9.3)(vite@6.4.5(@types/node@22.20.5)(terser@5.46.0))':
+  '@storybook/react-vite@8.6.19(@storybook/test@8.6.15(storybook@8.6.19(prettier@3.9.10)(supports-color@5.5.0)))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rollup@4.67.4)(storybook@8.6.19(prettier@3.9.10)(supports-color@5.5.0))(supports-color@5.5.0)(typescript@5.9.3)(vite@6.4.5(@types/node@22.20.5)(terser@5.51.4))':
     dependencies:
-      '@joshwooding/vite-plugin-react-docgen-typescript': 0.5.0(typescript@5.9.3)(vite@6.4.5(@types/node@22.20.5)(terser@5.46.0))
+      '@joshwooding/vite-plugin-react-docgen-typescript': 0.5.0(typescript@5.9.3)(vite@6.4.5(@types/node@22.20.5)(terser@5.51.4))
       '@rollup/pluginutils': 5.5.1(rollup@4.67.4)
-      '@storybook/builder-vite': 8.6.19(storybook@8.6.19(prettier@3.9.10)(supports-color@5.5.0))(vite@6.4.5(@types/node@22.20.5)(terser@5.46.0))
+      '@storybook/builder-vite': 8.6.19(storybook@8.6.19(prettier@3.9.10)(supports-color@5.5.0))(vite@6.4.5(@types/node@22.20.5)(terser@5.51.4))
       '@storybook/react': 8.6.19(@storybook/test@8.6.15(storybook@8.6.19(prettier@3.9.10)(supports-color@5.5.0)))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(storybook@8.6.19(prettier@3.9.10)(supports-color@5.5.0))(typescript@5.9.3)
       find-up: 5.0.0
       magic-string: 0.30.21
@@ -6930,7 +6935,7 @@ snapshots:
       resolve: 1.22.13
       storybook: 8.6.19(prettier@3.9.10)(supports-color@5.5.0)
       tsconfig-paths: 4.2.0
-      vite: 6.4.5(@types/node@22.20.5)(terser@5.46.0)
+      vite: 6.4.5(@types/node@22.20.5)(terser@5.51.4)
     optionalDependencies:
       '@storybook/test': 8.6.15(storybook@8.6.19(prettier@3.9.10)(supports-color@5.5.0))
     transitivePeerDependencies:
@@ -10882,7 +10887,7 @@ snapshots:
       '@jridgewell/trace-mapping': 0.3.31
       jest-worker: 27.5.1
       schema-utils: 4.8.1(webpack@5.105.0(@swc/core@1.16.21)(esbuild@0.25.12)(postcss@8.5.32)(uglify-js@3.19.3))
-      terser: 5.46.0
+      terser: 5.51.4
       webpack: 5.105.0(@swc/core@1.16.21)(esbuild@0.25.12)(postcss@8.5.32)(uglify-js@3.19.3)
     optionalDependencies:
       '@swc/core': 1.16.21
@@ -10891,7 +10896,7 @@ snapshots:
       uglify-js: 3.19.3
     optional: true
 
-  terser@5.46.0:
+  terser@5.51.4:
     dependencies:
       '@jridgewell/source-map': 0.3.11
       acorn: 8.19.0
@@ -11150,7 +11155,7 @@ snapshots:
       spdx-correct: 3.2.0
       spdx-expression-parse: 3.0.1
 
-  vite@6.4.5(@types/node@22.20.5)(terser@5.46.0):
+  vite@6.4.5(@types/node@22.20.5)(terser@5.51.4):
     dependencies:
       esbuild: 0.25.12
       fdir: 6.5.0(picomatch@4.0.7)
@@ -11161,7 +11166,7 @@ snapshots:
     optionalDependencies:
       '@types/node': 22.20.5
       fsevents: 2.3.3
-      terser: 5.46.0
+      terser: 5.51.4
 
   w3c-xmlserializer@5.0.0:
     dependencies:
